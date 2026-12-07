@@ -1,0 +1,20 @@
+{
+  "name": "geoip2_tools",
+  "package": "geoip2-tools",
+  "version": "1.0.0",
+  "title": "مكتبة geoip2_tools — مكتبة geoip2_tools للغة APL للغة APL",
+  "description": "مكتبة geoip2_tools للغة APL. كلمات عربية للغة APL تلف حزمة geoip2_tools.",
+  "entry": "geoip2_tools_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "geoip2-tools"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "geoip2_tools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-geoip2_tools"
+}
